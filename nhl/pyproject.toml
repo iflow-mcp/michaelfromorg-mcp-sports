@@ -1,9 +1,9 @@
 [project]
-name = "nhl"
+name = "iflow-mcp_michaelfromorg-nhl"
 version = "0.1.0"
 description = "An MCP server for NHL data."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = ["httpx>=0.28.1", "mcp>=1.1.1"]
 
 [build-system]
@@ -11,4 +11,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project.scripts]
-nhl = "nhl:main"
+iflow-mcp_michaelfromorg-nhl = "nhl:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nhl"]
